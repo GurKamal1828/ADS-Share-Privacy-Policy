@@ -1,6 +1,6 @@
-ADS-Share – Privacy Policy
+Dealync – Privacy Policy
 
-ADS-Share, developed by GoodPegg, respects your privacy and is committed to protecting your personal information. This Privacy Policy explains how we collect, use, store, and share information when you use ADS-Share.
+Dealync, developed by GoodPegg, respects your privacy and is committed to protecting your personal information. This Privacy Policy explains how we collect, use, store, and share information when you use Dealync.
 
 1. Information We Collect
 Personal Information
@@ -28,7 +28,7 @@ We implement reasonable measures to protect your data
 Absolute security cannot be guaranteed for data transmitted over the internet or stored on your device
 
 4. Third-Party Services
-ADS-Share uses third-party services, including:
+Dealync uses third-party services, including:
 Firebase (analytics and crash reporting)
 Apple/Google for subscription processing
 These services may collect anonymized data to help improve the app. All third-party services comply with applicable laws.
@@ -40,7 +40,7 @@ Request deletion of your personal information (except where retention is require
 For any requests, contact: info@goodpegg.com
 
 6. Children’s Privacy
-ADS-Share is not intended for children under 13 years old. We do not knowingly collect information from children. If we become aware, we will delete it promptly.
+Dealync is not intended for children under 13 years old. We do not knowingly collect information from children. If we become aware, we will delete it promptly.
 
 7. Changes to This Privacy Policy
 We may update this Privacy Policy. Updates will include an updated effective date. Continued use of the app constitutes acceptance of the updated policy.
